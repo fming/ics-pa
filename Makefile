@@ -1,5 +1,5 @@
-STUID = 231220000
-STUNAME = 张三
+STUID = 000000000
+STUNAME = FangMing
 
 # DO NOT modify the following code!!!
 
